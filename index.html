@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Digital Love Letter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="controls">
+        <h2 id="countdown">Loading Countdown...</h2>
+        <button onclick="generatePoem()">✨ Generate Secret Poem</button>
+        <p id="poem-display"></p>
+    </div>
+
+    <div class="envelope-wrapper" onclick="openEnvelope()">
+        <div class="envelope" id="env">
+            <div class="wax-seal" id="seal">❤</div>
+        </div>
+    </div>
+
+    <div id="message-area">
+        <p id="user-text">"My love for you grows with every heartbeat..."</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
